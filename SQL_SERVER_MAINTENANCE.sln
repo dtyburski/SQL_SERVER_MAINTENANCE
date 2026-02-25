@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SQL_SERVER_MAINTENANCE", "SQL_SERVER_MAINTENANCE\SQL_SERVER_MAINTENANCE.csproj", "{139C8F46-F857-42FD-A8EF-32AE62684844}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{139C8F46-F857-42FD-A8EF-32AE62684844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{139C8F46-F857-42FD-A8EF-32AE62684844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{139C8F46-F857-42FD-A8EF-32AE62684844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{139C8F46-F857-42FD-A8EF-32AE62684844}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F35B3A37-5F64-4F7A-929A-49391003A20E}
+	EndGlobalSection
+EndGlobal
